@@ -1,0 +1,111 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>InteractUp — Your people. Your ideas. Your impact.</title>
+<meta name="claude:search" content="A redesign concept website for InteractUp, a youth public speaking and leadership community. Visitors explore opportunities, practise a 30-second speech, get matched to programmes and send partnership inquiries. Bold purple and lime design.">
+<meta name="description" content="InteractUp website redesign concept: explore youth opportunities, build confidence and connect with a community.">
+<meta property="og:title" content="InteractUp: your people, your ideas, your impact"><meta property="og:description" content="Make your next move.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<script>
+(()=>{let t;try{t=localStorage.getItem('interactup-theme')}catch{}
+if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';
+document.documentElement.dataset.theme=t})();
+</script>
+<style>
+:root{color-scheme:light;--bg:#f7f7fb;--card:#fff;--ink:#15152b;--p:#6d4aff;--l:#d9ff63;--pk:#ff70b5;--c:#7ce6ff;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#100f22;--card:#1c1b36;--ink:#f4f3ff}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#100f22;--card:#1c1b36;--ink:#f4f3ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'DM Sans',sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:.98;margin:0 0 .5em;letter-spacing:-.03em}h1{font-size:clamp(3.2rem,9vw,7.4rem)}h2{font-size:clamp(2.1rem,5vw,4rem)}h3{font-size:1.4rem}
+section,header,footer{padding:72px max(20px,calc(50% - 570px))}a{color:inherit}
+nav{position:sticky;top:env(safe-area-inset-top,0);z-index:9;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:10px max(20px,calc(50% - 570px))}
+#links{display:flex;gap:18px;align-items:center}#links a{text-decoration:none}#links a.on{text-decoration:underline 3px var(--p);text-underline-offset:6px}#menu{display:none}
+@media(max-width:900px){#menu{display:block}#links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--card);flex-direction:column;padding:20px}#links.open{display:flex}}
+.b,button{font:600 1rem 'DM Sans';border:2px solid var(--ink);border-radius:99px;padding:10px 20px;background:none;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block;transition:transform .2s}.b:hover,button:hover{transform:translateY(-2px)}
+.fill{background:var(--p);border-color:var(--p);color:#fff!important}[aria-pressed=true]{background:var(--ink);color:var(--bg)}:focus-visible{outline:3px solid var(--pk);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:40px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px;margin-top:24px}
+.card{background:var(--card);border-radius:24px;padding:24px}.card:first-child{border-top-right-radius:72px}
+.orbit{position:relative;aspect-ratio:1;max-width:480px;width:100%;margin:auto;border:2px dashed var(--p);border-radius:50%}
+.orbit::before{content:"";position:absolute;inset:18%;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--c),var(--p) 55%,#2a1580);box-shadow:0 30px 60px #6d4aff66}
+.orbit b{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#fff;font:800 2rem/1 'Bricolage Grotesque'}
+.orbit button{position:absolute;background:var(--l);color:#15152b;border-color:#15152b;transform:translate(-50%,-50%);animation:f 5s ease-in-out infinite alternate}
+@keyframes f{to{margin-top:14px}}
+.dark{background:#15152b;color:#fff;--ink:#fff;--bg:#15152b;--card:#26244a}.lime{background:var(--l);color:#15152b;--ink:#15152b;--card:#fff;--bg:#d9ff63}
+#time{font:800 clamp(6rem,18vw,11rem)/1 'Bricolage Grotesque';color:var(--l)}progress{width:100%;accent-color:#ff70b5}
+input,select,textarea{width:100%;font:inherit;padding:12px;border-radius:12px;border:1px solid #8886;background:var(--card);color:var(--ink)}label{display:block;margin-bottom:10px;font-weight:600}
+dialog{background:var(--card);color:var(--ink);border:0;border-radius:24px;padding:28px;max-width:min(520px,92vw)}dialog::backdrop{background:#15152bcc}
+html.locked{overflow:hidden}dialog{max-height:85dvh;overflow:auto;overscroll-behavior:contain}#dt{padding-right:48px}
+#x{position:absolute;top:12px;right:12px;width:44px;height:44px;padding:0;font-size:1.6rem;line-height:1}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+@media(max-width:420px){.orbit{max-width:calc(100% - 20px)}}
+</style></head><body>
+<nav aria-label="Main"><a href="#top" style="text-decoration:none;font:800 1.5rem 'Bricolage Grotesque'">InteractUp</a><div class="row"><button id="theme" type="button" aria-label="Switch to dark mode">🌙</button><button id="menu" aria-expanded="false">Menu</button></div>
+<div id="links"><a href="#explore">Opportunities</a><a href="#booth">Speaker Booth</a><a href="#events">Experiences</a><a href="#partner">Campuses & partners</a><a href="#about">About</a><a class="b fill join">Join the community</a></div></nav>
+
+<header id="top" class="two"><div><h1>Your people.<br>Your ideas.<br>Your impact.</h1><p>A place to find opportunities, build confidence, meet ambitious people and turn “what if?” into “what’s next?”</p>
+<div class="row"><a class="b fill" href="#explore">Explore opportunities</a><a class="b" href="#about">Discover InteractUp</a><a class="b join">Join the community</a></div></div>
+<div class="orbit" id="orbit"><b>Make your<br>next move</b></div></header>
+
+<section id="explore"><h2>Find your opening</h2><label>Search opportunities<input id="q" type="search" placeholder="Try “audit”, “debate” or “founder”"></label><div class="row" id="cats"></div><div class="grid" id="opps" aria-live="polite"></div></section>
+
+<section id="booth" class="dark two"><div><h2>30 seconds.<br>One bold idea.</h2><h3 id="prompt" aria-live="polite">What would your dream campus look like?</h3><div class="row"><button class="fill" id="go">Start</button><button id="reset">Restart</button><button id="next">New prompt</button></div><p id="msg" role="status">Press start, then speak out loud. Nothing is recorded.</p></div><div><div id="time">30</div><progress id="bar" max="30" value="30" aria-label="Time left"></progress></div></section>
+
+<section id="match" class="two"><div><h2>Not sure where to start?</h2><p>Answer three questions and get three places to begin.</p></div><form id="mf" class="card"><label>I am a<select id="who"><option>Student</option><option>Working professional</option><option>Founder</option></select></label><label>I want to<select id="goal"><option value="0">Speak and lead with confidence</option><option value="1">Get real work experience</option><option value="3">Build a venture</option><option value="4">Meet my people</option></select></label><label>I prefer<select id="how"><option value="6">Live sessions and events</option><option value="2">Friendly competition</option><option value="5">Global conversations</option></select></label><button class="fill">Show my matches</button><div id="res" aria-live="polite"></div></form></section>
+
+<section id="journey"><h2>From first hello to real impact</h2><div class="row" id="steps"></div><div class="card" style="margin-top:20px" aria-live="polite"><h3 id="st"></h3><p id="sd"></p></div></section>
+
+<section id="events"><h2>Experiences</h2><p><strong>Demo listings.</strong> These show formats InteractUp describes. They are not scheduled events; ask the community for real dates.</p><div class="row" id="ef"></div><div class="grid" id="ev"></div></section>
+
+<section id="founders" class="lime two"><div><h2>Got a half-formed idea? Good.</h2><p>Blueprint Syndicate and the Start-Up Group are where InteractUp members prototype, test and pitch.</p><a class="b" href="https://forms.gle/HYiU5XBBmQqhFTzx6" target="_blank" rel="noopener">Submit a real pitch deck</a></div><form id="idea" class="card"><label>Your idea in one line<input id="it" required minlength="10" maxlength="140"></label><button class="fill">Pin to my idea wall</button><p>Demo wall: saved only in this browser, sent to no one.</p><ul id="wall"></ul></form></section>
+
+<section id="partner" class="two"><div><h2>Bring possibilities to your campus.</h2><p>Campus chapters, student leadership programmes, workshops, live projects, internships and competitions.</p><h3>Connect with the next generation of changemakers.</h3><p>Brand campaigns, event sponsorship, talent discovery, market research, audits and social impact work.</p></div>
+<form id="pf" class="card"><h3>Partnership inquiry</h3><label>Institution or company<input name="Organisation" required></label><label>Contact person<input name="Contact" required></label><label>Email<input name="Email" type="email" required></label><label>Type<select name="Type"><option>College or university</option><option>School</option><option>Company or brand</option><option>Community or NGO</option></select></label><label>Interested in<select name="Interest"><option>Campus chapter</option><option>Workshops or competitions</option><option>Sponsorship or campaign</option><option>Live project or talent</option></select></label><label>Message<textarea name="Message" required minlength="15" rows="3"></textarea></label><button class="fill">Prepare WhatsApp message</button><p id="ps" role="status">You review and send it yourself. This site stores nothing.</p></form></section>
+
+<section id="about" class="dark"><h2>Talent meets opportunity here.</h2><p style="font-size:1.25rem;max-width:62ch">InteractUp is a registered national-level NGO helping young people learn, lead, innovate and grow. It brings students, professionals, institutions and organisations together through national competitions, entrepreneurship initiatives, leadership programmes, networking and international youth summits.</p><div class="row"><h3 style="color:var(--l)">6,000+ members</h3><span>and</span><h3 style="color:var(--c)">45+ campuses</h3><span>as reported on interactup.in</span></div></section>
+
+<section class="lime" style="text-align:center"><h2>Big things begin with a first step.</h2><a class="b fill join">Join the InteractUp Community</a></section>
+<footer><div class="row"><strong>InteractUp</strong><a href="#explore">Opportunities</a><a href="#partner">Campus and brand partnerships</a><a href="#about">About</a><a class="join">Community</a><a href="https://www.linkedin.com/company/interactup/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/interactup/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/918383848516" target="_blank" rel="noopener">+91 83838 48516</a><button id="priv">Privacy</button><button id="terms">Terms</button></div></footer>
+<dialog id="dlg" aria-labelledby="dt"><button id="x" type="button" data-close aria-label="Close popup">×</button><h3 id="dt"></h3><p id="dd"></p><div class="row"><a class="b fill join">Ask in the community</a><button type="button" data-close>Close</button></div></dialog>
+<script>
+const $=s=>document.querySelector(s),el=(t,h,p)=>{const e=document.createElement(t);e.innerHTML=h;p.append(e);return e};
+const show=(t,d)=>{$('#dt').textContent=t;$('#dd').textContent=d;if(!$('#dlg').open)$('#dlg').showModal();document.documentElement.classList.add('locked')};
+const C=['Skills & leadership','Career & live projects','Competitions','Entrepreneurship','Community','Global exposure','Workshops & events'];
+const O=[['🎙️','Fluency & weekend sessions',0,'Impromptu speaking and interpersonal skill circles for beating stage fear.'],['🎤','InspireTalk',0,'Speaker sessions where leaders and founders share career lessons.'],['🔍','Live projects',1,'Mystery, stock and asset audits and market research across Indian cities.'],['💼','LinkedIn personal branding',1,'Profile building, CV reviews and professional visibility.'],['🏆','National competitions',2,'Speaking contests, debates and case leagues.'],['🚀','Start-Up Group',3,'Connects early founders with pitch arenas and funding expos.'],['🧩','Blueprint Syndicate',3,'Design business models, prototype and test new ideas.'],['🤝','Connect Circle',4,'Supportive peer circles for real friendships.'],['❤️','InteractUp Social',4,'Education support and civic drives in schools and communities.'],['🌍','InteractUp International',5,'Monthly international youth conferences and summits.'],['🧠','Mind Nutrients',6,'Invite-only peer sessions on valuation, AI and strategy.'],['🎭','Theatre Group',6,'Acting, storytelling and scriptwriting for stage presence.']];
+const card=(o,p)=>{const d=el('article',`<h3>${o[0]} ${o[1]}</h3><p><small>${C[o[2]]}</small><br>${o[3]}</p><button>View details</button>`,p);d.className='card';d.querySelector('button').onclick=()=>show(o[1],o[3]+' Dates, eligibility and how to apply are not listed here, so confirm them with the community.')};
+let cat=-1;
+function draw(){const q=$('#q').value.toLowerCase();$('#opps').innerHTML='';O.filter(o=>(cat<0||o[2]===cat)&&(o[1]+o[3]+C[o[2]]).toLowerCase().includes(q)).forEach(o=>card(o,$('#opps')));if(!$('#opps').children.length)el('p','No matches. Clear the search or choose “All”.',$('#opps'));[...$('#cats').children].forEach((b,i)=>b.setAttribute('aria-pressed',i-1===cat))}
+['All',...C].forEach((c,i)=>el('button',c,$('#cats')).onclick=()=>{cat=i-1;draw()});$('#q').oninput=draw;draw();
+[[0,'Lead',50,2],[1,'Build',96,32],[3,'Pitch',80,89],[4,'Connect',18,87],[5,'Go global',4,34]].forEach(([c,n,x,y],i)=>{const b=el('button',n,$('#orbit'));b.style.cssText=`left:${x}%;top:${y}%;animation-delay:-${i}s`;b.onclick=()=>{cat=c;$('#q').value='';draw();$('#explore').scrollIntoView()}});
+const P=['What would your dream campus look like?','Is failure a shortcut to growth?','Pitch a fix for one everyday student problem.','What makes a community truly inclusive?','What one thing would you change about the world?','Should every student try entrepreneurship?'];
+let left=30,end,timer,pi=0;
+const paint=()=>{$('#time').textContent=Math.ceil(left);$('#bar').value=left};
+const stop=(l='Start')=>{clearInterval(timer);timer=0;$('#go').textContent=l};
+const reset=()=>{stop();left=30;paint();$('#msg').textContent='Ready when you are.'};
+$('#go').onclick=()=>{if(timer){stop('Resume');$('#msg').textContent='Paused.';return}if(left<=0)reset();end=Date.now()+left*1000;$('#go').textContent='Pause';$('#msg').textContent='Go. Make one clear point.';timer=setInterval(()=>{left=Math.max(0,(end-Date.now())/1000);paint();if(!left){stop('Go again');$('#msg').textContent='You did it: 30 seconds on your feet. Now try a stronger opening line.'}},100)};
+$('#reset').onclick=reset;
+$('#next').onclick=()=>{let next=pi;while(next===pi){next=Math.floor(Math.random()*P.length)}pi=next;$('#prompt').textContent=P[pi];reset()};
+$('#mf').onsubmit=e=>{e.preventDefault();const w=$('#who').value,s={};O.forEach((o,i)=>s[i]=(o[2]==$('#goal').value?4:0)+(o[2]==$('#how').value?2:0)+((w=='Founder'&&o[2]==3)||(w=='Student'&&o[2]==0)||(w=='Working professional'&&o[2]==4)?1:0));$('#res').innerHTML='';O.map((o,i)=>[s[i],o]).sort((a,b)=>b[0]-a[0]).slice(0,3).forEach(x=>card(x[1],$('#res')))};
+[['Discover','Meet the community and see what fits you.'],['Explore','Try a circle, a session or a speaking prompt.'],['Participate','Join debates, contests and meetups.'],['Build','Take on live projects or prototype an idea.'],['Lead','Host a session or help run a campus chapter.'],['Impact','Mentor newcomers and serve your community.']].forEach(([t,d],i)=>{const b=el('button',`${i+1}. ${t}`,$('#steps'));b.onclick=()=>{$('#st').textContent=t;$('#sd').textContent=d;[...$('#steps').children].forEach(x=>x.setAttribute('aria-pressed',x===b))};if(!i)b.click()});
+const E=[['Youth summit','Delegates meet for cross-border dialogue.'],['Leadership','A day of team challenges and facilitation practice.'],['Workshop','Hands-on impromptu speaking practice.'],['Competition','A debate or case round with peer feedback.'],['Networking','An informal meetup for students and professionals.'],['Entrepreneurship','Pitch an early idea and gather feedback.']];
+const events=f=>{$('#ev').innerHTML='';E.filter(x=>f=='All'||x[0]==f).forEach(([t,d])=>{const a=el('article',`<h3>${t}</h3><p>Sample: ${d}</p><button>Register interest</button>`,$('#ev'));a.className='card';a.querySelector('button').onclick=()=>show(t+' (demo)',d+' This is a sample, so no registration is recorded. Ask the community about real dates.')});[...$('#ef').children].forEach(b=>b.setAttribute('aria-pressed',b.textContent==f))};
+['All',...E.map(x=>x[0])].forEach(t=>el('button',t,$('#ef')).onclick=()=>events(t));events('All');
+let ideas=[];try{ideas=JSON.parse(localStorage.getItem('ideas'))||[]}catch{}
+const wall=()=>{$('#wall').innerHTML='';ideas.forEach(t=>el('li','',$('#wall')).textContent=t)};wall();
+$('#idea').onsubmit=e=>{e.preventDefault();ideas=[$('#it').value,...ideas].slice(0,5);try{localStorage.setItem('ideas',JSON.stringify(ideas))}catch{}wall();$('#idea').querySelector('p').textContent='Saved in this browser only. Your idea is not sent to InteractUp.';e.target.reset()};
+$('#pf').onsubmit=e=>{e.preventDefault();const t=[...new FormData(e.target)].map(x=>x.join(': ')).join('\n');$('#ps').innerHTML='Your message is ready, not yet sent. <a target="_blank" rel="noopener">Open WhatsApp to send it</a>.';$('#ps a').href='https://wa.me/918383848516?text='+encodeURIComponent(t)};
+document.querySelectorAll('.join').forEach(a=>{a.href='https://chat.whatsapp.com/LVXuFXetdjK0S8jAUXOZgh';a.target='_blank';a.rel='noopener noreferrer'});
+$('#priv').onclick=()=>show('Privacy (draft)','This site has no server database or analytics code. Demo ideas stay in your browser. Inquiries leave only when you send them in WhatsApp. InteractUp should review this before launch.');
+$('#terms').onclick=()=>show('Terms (draft)','This is a redesign concept. Programme details may change and listings marked demo are illustrative. InteractUp should supply final terms.');
+$('#menu').onclick=()=>{const open=$('#links').classList.toggle('open');$('#menu').setAttribute('aria-expanded',String(open))};
+const paintTheme=()=>{const dark=document.documentElement.dataset.theme==='dark',label=dark?'Switch to light mode':'Switch to dark mode';$('#theme').textContent=dark?'☀️':'🌙';$('#theme').setAttribute('aria-label',label);$('#theme').title=label};
+$('#theme').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('interactup-theme',t)}catch{}paintTheme()};
+paintTheme();
+const dlg=$('#dlg'),unlock=()=>document.documentElement.classList.remove('locked'),shut=()=>{if(dlg.open)dlg.close();unlock()};
+const outside=e=>{const r=dlg.getBoundingClientRect();return e.target===dlg&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)};
+let downOutside=false;
+dlg.addEventListener('pointerdown',e=>downOutside=outside(e));
+dlg.addEventListener('click',e=>{if(e.target.closest('[data-close]')||(downOutside&&outside(e)))shut();downOutside=false});
+dlg.addEventListener('close',unlock);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dlg.open){e.preventDefault();shut()}});
+$('#links').onclick=e=>{if(e.target.closest('a')){$('#links').classList.remove('open');$('#menu').setAttribute('aria-expanded','false')}};
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&document.querySelectorAll('#links a').forEach(a=>a.classList.toggle('on',a.hash=='#'+e.target.id))),{rootMargin:'-40% 0px -55%'});document.querySelectorAll('section').forEach(s=>s.id&&io.observe(s));
+</script></body></html>
